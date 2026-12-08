@@ -1,0 +1,12 @@
+{
+  "name": "pirate-token-expected",
+  "version": "1.0.0",
+  "description": "Expected value calculator for Fortnite Pirate Token odds and chest counts",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["fortnite", "pirate-token", "odds", "calculator", "expected-value"],
+  "author": "",
+  "license": "MIT"
+}
